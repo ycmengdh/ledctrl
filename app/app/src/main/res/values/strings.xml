@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">USB 串口控制</string>
+    <string name="serial_parameters">9600 · 8N1 · 无流控</string>
+    <string name="serial_log">收发记录 · HEX</string>
+    <string name="led_on">开灯</string>
+    <string name="led_off">关灯</string>
+    <string name="brightness_hint">亮度（0–255）</string>
+    <string name="brightness_apply">设置亮度</string>
+    <string name="brightness_invalid">请输入 0 到 255 的整数</string>
+    <string name="brightness_unconfirmed">当前亮度 · 等待设备回传</string>
+    <string name="brightness_confirmed">当前亮度 · %1$d / 255</string>
+</resources>
